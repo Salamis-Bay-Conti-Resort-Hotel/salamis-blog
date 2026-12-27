@@ -398,7 +398,7 @@ function parse(raw) {
         flush();
         const title = line.replace(/:\s*$/, '').trim();
         const isFaqQuestion = /\?$/.test(title) && currentSection &&
-          /frequently asked|faq|sık sorulan/i.test(currentSection.title);
+          /frequently asked|faq|sık(ça)? sorulan/i.test(currentSection.title);
         if (isFaqQuestion) {
           currentSection.body.push({ type: 'h3', title });
         } else {
