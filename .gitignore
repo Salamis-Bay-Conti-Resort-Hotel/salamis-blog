@@ -1,2 +1,4 @@
 .env
 node_modules/
+auto-process.md
+auto-process.js
